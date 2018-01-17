@@ -7,3 +7,6 @@ Create a aws swarm:
 
 Connect to aws swarm [to do]:
 - https://docs.docker.com/docker-cloud/cloud-swarm/connect-to-swarm/
+
+Deploy to aws swarm [to do]:
+- https://docs.docker.com/get-started/part6/
