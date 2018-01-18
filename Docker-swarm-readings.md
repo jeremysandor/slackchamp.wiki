@@ -10,3 +10,6 @@ Connect to aws swarm [to do]:
 
 Deploy to aws swarm [to do]:
 - https://docs.docker.com/get-started/part6/
+
+More robust docker-compose file for deploy:
+- https://github.com/docker/labs/blob/master/beginner/chapters/votingapp.md
