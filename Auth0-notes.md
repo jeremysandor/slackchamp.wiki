@@ -1,0 +1,3 @@
+- Auth0 scopes:
+  - These are important for returning metadata from the auth0 token. Here is an article that (somewhat) clarifies:
+    - https://auth0.com/docs/scopes/current#openid-connect-scopes
