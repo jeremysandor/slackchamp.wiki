@@ -1,0 +1,2 @@
+- Great breakdown of the OPTIONS request that precedes front-end requests: 
+  - https://stackoverflow.com/questions/43871637/no-access-control-allow-origin-header-is-present-on-the-requested-resource-whe/43881141
