@@ -1,4 +1,4 @@
-- Error: `Cannot read property cancel of undefined`
+- UI error: `Cannot read property cancel of undefined`
   - Only occurs in production
   - This is a fix that works:
     - https://github.com/react-boilerplate/react-boilerplate/issues/2021
