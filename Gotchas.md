@@ -9,6 +9,9 @@
   - credit to: https://github.com/github/fetch/issues/349
 
 - Views were not changing on route change:
-  - https://github.com/reactjs/react-redux/blob/master/docs/troubleshooting.md#my-views-arent-updating-when-something-changes-outside-of-redux
-  - crucial element is `const withConnect = connect(mapStateToProps, mapDispatchToProps, null, {pure: false});`
-    - `null, {pure: false}` was added to connect
+  - wrap App with `export const AppContainer =  withRouter(connect(state, props)(App));` 
+    - from:https://reacttraining.com/react-router/web/guides/redux-integration
+  - alternate (not recommended) solution:
+    - https://github.com/reactjs/react-redux/blob/master/docs/troubleshooting.md#my-views-arent-updating-when-something-changes-outside-of-redux
+    - crucial element is `const withConnect = connect(mapStateToProps, mapDispatchToProps, null, {pure: false});`
+      - `null, {pure: false}` was added to connect
